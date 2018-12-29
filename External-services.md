@@ -8,3 +8,19 @@ gustaw.daniel+autodating@gmail.com
 - [ ] Tomasz Zygadlo
 tzygadl@gmail.com
 
+> https://app.hubspot.com
+
+My index
+
+    HubSpot Autodating
+
+# 2) Post AutoDating.pl
+
+- [x] Daniel Gustaw
+d.gustaw@autodating.pl
+
+> https://poczta.hekko.pl
+
+My index
+
+    Poczta AutoDating.pl
