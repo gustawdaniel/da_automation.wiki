@@ -24,3 +24,24 @@ d.gustaw@autodating.pl
 My index
 
     Poczta AutoDating.pl
+
+# 3) VPS Server
+
+- [x] root
+
+> 51.255.196.110
+
+My index
+
+    Autodating VPS
+
+# 4) TypeForm
+
+- [x] Shared account
+d.gustaw@autodating.pl
+
+> https://admin.typeform.com/workspaces/vf5BaJ/
+
+# 5) Google Analitics 
+
+> https://analytics.google.com/analytics/web/#/report-home/a125016819w183520022p181044729
