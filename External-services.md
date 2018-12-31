@@ -45,3 +45,11 @@ d.gustaw@autodating.pl
 # 5) Google Analitics 
 
 > https://analytics.google.com/analytics/web/#/report-home/a125016819w183520022p181044729
+
+# 6) Yandex Metrica
+
+> https://metrica.yandex.com/dashboard?group=day&period=week&id=50182624
+
+# 7) Google Adwords
+
+> https://ads.google.com/aw/campaigns?ocid=301697733&__c=6895940317&authuser=0&__u=9089393332
